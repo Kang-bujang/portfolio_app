@@ -15,20 +15,20 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "Min Kim | Portfolio",
-  description: "김민의 개인 포트폴리오 — Full Stack Developer 전문가",
-  keywords: ["portfolio", "developer", "frontend", "react", "next.js", "typescript"],
+  title: "Kang Soungyun | Portfolio",
+  description: "강성윤의 개인 포트폴리오 — 사업개발전문가",
+  keywords: ["portfolio", "business development", "strategy", "partnership", "sales"],
   openGraph: {
-    title: "Min Kim | Portfolio",
-    description: "김민의 개인 포트폴리오 — Full Stack Developer 전문가",
+    title: "Kang Soungyun | Portfolio",
+    description: "강성윤의 개인 포트폴리오 — 사업개발전문가",
     url: "https://minkim.dev",
-    siteName: "Min Kim Portfolio",
+    siteName: "Kang Soungyun Portfolio",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Min Kim | Portfolio",
-    description: "김민의 개인 포트폴리오 — Full Stack Developer 전문가",
+    title: "Kang Soungyun | Portfolio",
+    description: "강성윤의 개인 포트폴리오 — 사업개발전문가",
   },
   robots: { index: true, follow: true },
 };

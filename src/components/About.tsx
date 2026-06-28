@@ -77,9 +77,9 @@ export default function About() {
                 <span
                   className="font-display font-bold"
                   style={{ fontSize: '4rem', color: 'rgba(255,255,255,0.9)', lineHeight: 1 }}
-                  aria-label="김민 이니셜"
+                  aria-label="강성윤 이니셜"
                 >
-                  MK
+                  KS
                 </span>
                 {/* Decorative ring */}
                 <div

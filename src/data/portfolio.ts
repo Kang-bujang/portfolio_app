@@ -1,9 +1,9 @@
 export const personalInfo = {
-  name: "Min Kim",
-  nameKo: "김 민",
+  name: "Kang Soungyun",
+  nameKo: "강 성윤",
   greeting: "안녕하세요,",
-  titles: ["Full Stack Developer", "Frontend Engineer", "React Specialist"],
-  headline: "사용자 경험을 중심에 두고,\n아름다운 웹을 만드는 개발자입니다.",
+  titles: ["사업개발전문가"],
+  headline: "시장과 고객을 연결하고,\n비즈니스 성장을 만드는 전문가입니다.",
   email: "min.kim@example.com",
   location: "Seoul, Korea",
   availability: "구직 중",
@@ -14,9 +14,9 @@ export const personalInfo = {
 
 export const aboutInfo = {
   bio: [
-    "안녕하세요, 5년차 풀스택 개발자 김민입니다. 사용자 중심의 인터페이스와 탄탄한 백엔드 아키텍처를 설계하는 것을 즐깁니다.",
-    "React와 TypeScript를 주력으로 사용하며, Next.js App Router 기반의 서비스 개발 경험이 풍부합니다. 성능 최적화와 접근성 개선에 깊은 관심을 가지고 있습니다.",
-    "팀원과의 원활한 소통과 코드 품질을 중시하며, 유지보수하기 쉬운 클린 코드를 작성하려고 항상 노력합니다.",
+    "안녕하세요, 사업개발전문가 강성윤입니다. 시장 기회를 발굴하고 고객 중심의 성장 전략을 설계하는 것을 즐깁니다.",
+    "파트너십 구축, 신규 사업 기획, 세일즈 전략 수립을 통해 비즈니스 성과를 만드는 데 집중합니다.",
+    "팀원과의 원활한 소통과 실행력을 중시하며, 지속 가능한 성장을 만들기 위해 항상 노력합니다.",
   ],
   stats: [
     { label: "년 경력", value: 5 },
@@ -25,7 +25,7 @@ export const aboutInfo = {
     { label: "만족한 클라이언트", value: 12 },
   ],
   details: [
-    { label: "이름", value: "김 민" },
+    { label: "이름", value: "강 성윤" },
     { label: "이메일", value: "min.kim@example.com" },
     { label: "위치", value: "서울, 대한민국" },
     { label: "가용 여부", value: "구직 중 ✓" },
@@ -74,7 +74,7 @@ export const experiences = [
   {
     period: "2021.07 — 2023.02",
     company: "StartupHub Seoul",
-    role: "Full Stack Developer",
+    role: "사업개발전문가",
     tasks: [
       "Node.js + NestJS 기반 RESTful API 설계 및 개발",
       "React + Redux를 활용한 B2B 대시보드 개발",
